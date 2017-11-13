@@ -160,12 +160,15 @@ Añadimos dos variables calculadas a partir del parámetro fecha.evento. El mes 
 dataSet <- dataSet %>% 
   mutate(mes = month(fecha.evento)) %>% 
   mutate(año = year(fecha.evento))  # en inglés p
+
 Con esto el código ya estaría listo para analizar.
+
 Guardamos el código resultante.
 write.csv(dataSet, "dataSet.csv")
 Observaciones finales.
+
 Este código se puede reutilizar para cualquier otro artista simplemente cambiando el código correspondiente.
-Una
+
 
 Bibliografía y Referencias
 Lippell, Helen. 2016. “Big Data in the Media and Entertainment Sectors.” In New Horizons for a Data-Driven Economy: A Roadmap for Usage and Exploitation of Big Data in Europe, edited by José María Cavanillas, Edward Curry, and Wolfgang Wahlster, 245–59. Cham: Springer International Publishing. doi:10.1007/978-3-319-21569-3_14.
